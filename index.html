@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indicadores Económicos - Chile</title>
+    <!-- SEO meta tags -->
+    <meta name="description" content="Dashboard en tiempo real de los principales indicadores económicos de Chile (UF, Dólar, IPC) obtenidos de mindicador.cl">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-elements" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Indicadores Económicos <span>Chile</span></h1>
+            <p class="subtitle">Datos en tiempo real actualizados desde el Banco Central y la CMF</p>
+            <p class="last-updated" id="last-updated">Actualizando...</p>
+        </header>
+
+        <main>
+            <div id="loading" class="loading-container">
+                <div class="spinner"></div>
+                <p>Cargando indicadores...</p>
+            </div>
+            
+            <div id="error-message" class="error-message hidden" role="alert">
+                <p>Hubo un problema al cargar los datos. Por favor, intenta más tarde.</p>
+            </div>
+
+            <div class="indicators-grid" id="indicators-grid">
+                <!-- Cards will be injected here by JS -->
+            </div>
+        </main>
+        
+        <footer>
+            <p>Powered by <a href="https://mindicador.cl/" target="_blank" rel="noopener noreferrer">mindicador.cl</a> API</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
